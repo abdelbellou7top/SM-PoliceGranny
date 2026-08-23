@@ -9,7 +9,7 @@
 
   "gameplay_ads_mode": "aggressive",
   "min_time_before_gameplay_ads": "600",
-  "min_deaths_before_ads": "2",
+  "min_deaths_before_ads": "200",
 
   "max_count_ads": "500",
 
